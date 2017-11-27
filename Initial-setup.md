@@ -6,6 +6,7 @@
 --- 
 
 ## Clone repository locally:
+Tutorial: https://drive.google.com/open?id=1bJKrp5DBY9z2AUBBvdc3oab3LRGUoEZj
   - Create a folder named `workspace`
   - Open the above folder then press right click, then tap on `Git Bash here`
 
