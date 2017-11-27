@@ -3,6 +3,7 @@
   - `Github for Desktop`: https://desktop.github.com/
   - `Atom`: https://atom.io/
   - `Git-scm`: https://git-scm.com/
+  - `Node.js`: https://nodejs.org/en/
 --- 
 
 ## Clone repository locally:
