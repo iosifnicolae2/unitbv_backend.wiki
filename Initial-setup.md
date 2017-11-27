@@ -1,11 +1,26 @@
-1. Install recommended softwares:
-  - `Docker CE(stable)`: https://store.docker.com/editions/community/docker-ce-desktop-windows
+## Install recommended softwares:
+  - `Docker CE(stable)`: https://store.docker.com/editions/community/docker-ce-desktop-windows (if you don't have Windows 10 please use this link: https://docs.docker.com/toolbox/toolbox_install_windows/)
   - `Github for Desktop`: https://desktop.github.com/
   - `Atom`: https://atom.io/
   - `Git-scm`: https://git-scm.com/
-2. Clone the `unitbv_backend` repository:
-  - If you have Windows 10 activate `bash` command line: https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/
-  - open `Bash for Ubuntu on Windows`(from the above tutorial)
-  - Copy the repository link to your clipboard(CTRL+C): https://tppr.me/ZRRtB
-  - paste the following command in terminal: `git clone <your-repository-link>`(I think that for Windows terminal you have to Right click and the content from clipboard will be pasted)
-3. In the same command line cd into repository root folder and run `./build.sh` then `./start.sh`
+--- 
+
+## Clone repository locally:
+  - Create a folder named `workspace`
+  - Open the above folder then press right click, then tap on `Git Bash here`
+##### Generate a SSH key
+    - Run the following command: `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+    - Press ENTER for each option
+    - Run the following command: `eval $(ssh-agent -s)`
+    - you can find more information <a href="https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#platform-windows">here</a>
+#### Link created SSH key with Github account
+   - open the following link in your browser: https://github.com/settings/keys
+   - run the following command in `Git Bash`: `pbcopy < ~/.ssh/id_rsa.pub`
+   - Press `New SSH key` on Github settings page and the paste the content from your clipboard in `Key` field 
+#### Clone the repository
+  - Paste the following command in `Git Bash` terminal: `git clone git@github.com:iosifnicolae2/unitbv_backend.git`
+---
+## Start the software
+- run the following command in `Git Bash` terminal: `./start.sh`
+- if Docker requires some permissions let the Windows to allow them
+
