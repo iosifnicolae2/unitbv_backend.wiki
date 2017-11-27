@@ -8,14 +8,16 @@
 ## Clone repository locally:
   - Create a folder named `workspace`
   - Open the above folder then press right click, then tap on `Git Bash here`
+
 ##### Generate a SSH key
-    - Run the following command: `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
-    - Press ENTER for each option
-    - Run the following command: `eval $(ssh-agent -s)`
-    - you can find more information <a href="https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#platform-windows">here</a>
+- Run the following command: `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+- Press ENTER for each option
+- Run the following command: `eval $(ssh-agent -s)`
+- you can find more information <a href="https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#platform-windows">here</a>
+
 #### Link created SSH key with Github account
    - open the following link in your browser: https://github.com/settings/keys
-   - run the following command in `Git Bash`: `pbcopy < ~/.ssh/id_rsa.pub`
+   - run the following command in `Git Bash`: `clip < ~/.ssh/id_rsa.pub`
    - Press `New SSH key` on Github settings page and the paste the content from your clipboard in `Key` field 
 #### Clone the repository
   - Paste the following command in `Git Bash` terminal: `git clone git@github.com:iosifnicolae2/unitbv_backend.git`
