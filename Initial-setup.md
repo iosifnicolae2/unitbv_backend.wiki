@@ -24,6 +24,10 @@ Tutorial: https://drive.google.com/open?id=1bJKrp5DBY9z2AUBBvdc3oab3LRGUoEZj
   - Paste the following command in `Git Bash` terminal: `git clone git@github.com:iosifnicolae2/unitbv_backend.git`
 ---
 ## Start the software
-- run the following command in `Git Bash` terminal: `./start.sh`
+- run the following command in `Git Bash` terminal: `./scripts/start.sh`
 - if Docker requires some permissions let the Windows to allow them
 
+After you run `./scripts/start.sh`:
+ - you can run `docker-compose ps` and you should have a list of containers like here: https://tppr.me/uNmdh
+ - you can access `Mongo Express` at http://localhost:47935 (username: admin, password: `yt87uga9fy98asf89yasyf`)
+ - your instances should be live at http://localhost:48596
